@@ -29,7 +29,7 @@
 
 ## WordPress / PHP code
 
-*   Use WP caching mechanisms ([Transients API](http://codex.wordpress.org/Transients_API) or [Object Cache](http://codex.wordpress.org/Class_Reference/WP_Object_Cache)) where necessary, but remember that the WP caches extensively. Try to check if you actually need to cache.
+*   Use WP caching mechanisms ([Transients API](http://codex.wordpress.org/Transients_API) or [Object Cache](http://codex.wordpress.org/Class_Reference/WP_Object_Cache)) where necessary, but remember that the WP caches data extensively, and that there'll likely be plugin- or server-level caching of flat HTML in operation too.
 *   If you roll your own caching, build in a mechanism to refresh the cache when `?refresh=1` is appended to the URL.
 *   **Always** sanitize output and validate input! Learn the [WP core validation functions](http://codex.wordpress.org/Data_Validation) for these operations thoroughly. Learn from [Mark Jaquith](http://wordpress.tv/2011/01/29/mark-jaquith-theme-plugin-security/) (video).
 *   Get in the habit of using the [WP translation functions](http://codex.wordpress.org/I18n_for_WordPress_Developers#Introduction_to_Gettext) `_e()` and `__()`. Not essential, but easy to make it easy with editor shortcuts, and good future-proofing.
