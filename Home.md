@@ -12,3 +12,4 @@ Here you'll find general documentation for all things Pilau which aren't covered
 
 * [Coding best practices](https://github.com/pilau/base/wiki/Coding-best-practices)
 * [Coding workflow](https://github.com/pilau/base/wiki/Coding-workflow)
+* [Useful WordPress core functions](https://github.com/pilau/base/wiki/Useful-WordPress-core-functions)
