@@ -31,7 +31,7 @@ Useful when creating filters to override core functionality, and you just need t
 
 ## Media
 
-*   [media_sideload_image( $file_url, $post_id, $desc = null )](http://codex.wordpress.org/Function_Reference/media_sideload_image)` - Download an image from the specified URL and attach it to a post
+*   [`media_sideload_image( $file_url, $post_id, $desc = null )`](http://codex.wordpress.org/Function_Reference/media_sideload_image)` - Download an image from the specified URL and attach it to a post
 
 ## Essential Codex reference
 
