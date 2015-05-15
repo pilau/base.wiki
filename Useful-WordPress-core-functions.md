@@ -22,7 +22,7 @@ Useful when creating filters to override core functionality, and you just need t
 
 ## Conditionals
 
-*   [`in_the_loop()`](http://codex.wordpress.org/Function_Reference/in_the_loop)`
+*   [`in_the_loop()`](http://codex.wordpress.org/Function_Reference/in_the_loop)
 
 ## Templates
 
