@@ -11,3 +11,4 @@ Here you'll find general documentation for all things Pilau which aren't covered
 ## For developers
 
 * [Coding best practices](https://github.com/pilau/base/wiki/Coding-best-practices)
+* [Coding workflow](https://github.com/pilau/base/wiki/Coding-workflow)
