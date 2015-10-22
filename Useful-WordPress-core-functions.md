@@ -19,6 +19,8 @@ Useful when creating filters to override core functionality, and you just need t
 
 *   [`add_query_arg(  $param1, $param2, $old_query_or_uri )`](http://codex.wordpress.org/Function_Reference/add_query_arg) - Add a query string variable to a URL
 *   [`remove_query_arg( $key, $query )`](http://codex.wordpress.org/Function_Reference/remove_query_arg) - Strips a query string variable from the URL
+*   [`url_to_postid(  $url )`](https://codex.wordpress.org/Function_Reference/url_to_postid) - Converts a post URL into the post ID
+
 
 ## Conditionals
 
